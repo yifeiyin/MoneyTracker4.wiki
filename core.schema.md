@@ -1,0 +1,1 @@
+`core.schema` contains object schema for database objects. Objects are validated before they are stored in database.
