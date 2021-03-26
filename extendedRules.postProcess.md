@@ -6,7 +6,7 @@ It expects the following fields:
 - `otherSide`: String, should uniquely identify an account
 - `amount`: Number, the currency value in CAD
 
-It expects other mandatory fields to have '$' prepended in the key; `$` is removed and values are passed through directly.
+It expects other mandatory fields to have `$` prepended in the key; `$` is removed and values are passed through directly.
 - `$time`: corresponds to the final property `time`
 - `$title`: corresponds to the final property `title`
 - `$tags`: corresponds to the final property `tags`
